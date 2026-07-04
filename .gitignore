@@ -1,0 +1,19 @@
+# Logs generados en tiempo de ejecucion
+logs/*.log
+!logs/.gitkeep
+
+# Carpetas de salida (no deberian usarse dentro del repo: backupRoot vive fuera,
+# ver config/config.json - se mantienen ignoradas por si alguien las usa localmente)
+/backup/
+/inventory/
+/reports/
+
+# PowerShell
+*.ps1xml
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/

@@ -1,0 +1,11 @@
+{
+  "adbPath": "",
+  "backupRoot": "D:\\hard\\abrahamalanya\\Demo",
+  "logsRoot": "logs",
+  "generateInventory": true,
+  "verifyBackup": true,
+  "generateReport": true,
+  "calculateHash": true,
+  "logLevel": "INFO",
+  "threads": 4
+}

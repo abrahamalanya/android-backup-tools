@@ -1,0 +1,21 @@
+{
+  "include": [
+    "DCIM",
+    "Pictures",
+    "Movies",
+    "Documents",
+    "Download",
+    "Music",
+    "Recordings",
+    "Podcasts",
+    "Ringtones",
+    "Notifications",
+    "Alarms",
+    "Audiobooks",
+    "Android/media"
+  ],
+  "exclude": [
+    "Android/data",
+    "Android/obb"
+  ]
+}
